@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Luiz Ricardo de Sousa Fernandes — Estudante de Medicina e Pesquisador. Publicações, projetos e evidências científicas atualizadas." />
+  <title>Luiz Ricardo — Medicina & Pesquisa</title>
+
+  <!-- Google Fonts: Playfair Display (serif editorial) + Inter (sans clean) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <!-- ====== NAVBAR ====== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__brand" aria-label="Ir para o início">
+        <span class="nav__brand-mark">L<span class="nav__brand-dot">·</span>R</span>
+        <span class="nav__brand-text">Luiz Ricardo</span>
+      </a>
+
+      <nav class="nav__menu" aria-label="Navegação principal">
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#descontos" class="nav__link">Descontos</a>
+        <a href="#lattes" class="nav__link">Lattes</a>
+        <a href="#feed" class="nav__link">Pesquisa</a>
+        <a href="#contato" class="nav__link">Contato</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">Medicina · Pesquisa · Mentoria</span>
+          </span>
+
+          <h1 class="hero__title">
+            Luiz<br />
+            <em>Ricardo</em><br />
+            de Sousa Fernandes
+          </h1>
+
+          <p class="hero__subtitle">
+            Estudante de medicina e pesquisador — unindo prática clínica,
+            ciência e ensino para transformar cuidado em conhecimento.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#sobre" class="btn btn--primary">
+              Conheça meu trabalho
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#descontos" class="btn btn--ghost">Cupom Estratégia MED</a>
+          </div>
+
+          <ul class="hero__meta" role="list">
+            <li>
+              <span class="hero__meta-num">10%+</span>
+              <span class="hero__meta-label">Desconto Exclusivo</span>
+            </li>
+            <li>
+              <span class="hero__meta-num">Diário</span>
+              <span class="hero__meta-label">Feed Científico</span>
+            </li>
+            <li>
+              <span class="hero__meta-num">Lattes</span>
+              <span class="hero__meta-label">Atualizado</span>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="hero__media">
+          <!--
+            ============================================================
+            COMO TROCAR A FOTO DO HERÓI:
+            Substitua o arquivo em: frontend/assets/img/profile.jpg
+            Sugestão: retrato de busto, iluminação esverdeada, fundo escuro.
+            ============================================================
+          -->
+          <div class="hero__photo-frame">
+            <img
+              src="assets/img/9d358c11-bc59-4437-af04-4b79dd68a4c8.png"
+              alt="Retrato de Luiz Ricardo de Sousa Fernandes"
+              class="hero__photo"
+              loading="eager"
+              width="600"
+              height="800"
+            />
+            <div class="hero__photo-overlay" aria-hidden="true"></div>
+          </div>
+
+          <figcaption class="hero__badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6 4.4 2.3 7.2L12 16.8 5.7 21l2.3-7.2-6-4.4h7.6L12 2z"/></svg>
+            <span>Atualizado em tempo real</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>role para descobrir</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ====== SOBRE MIM ====== -->
+    <section class="about" id="sobre">
+      <div class="container about__grid">
+        <div class="about__intro">
+          <span class="eyebrow eyebrow--light">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">Sobre mim</span>
+          </span>
+
+          <h2 class="section__title">
+            Um médico em formação,<br />
+            <em>com a ciência como bússola.</em>
+          </h2>
+        </div>
+
+        <div class="about__text">
+          <p class="lead">
+            Sou <strong>Luiz Ricardo de Sousa Fernandes</strong>, estudante de medicina
+            e pesquisador dedicado a entender a prática clínica a partir de
+            evidências robustas — e a devolver à sociedade esse conhecimento de
+            forma clara, humana e útil.
+          </p>
+
+          <p>
+            Atuo na interseção entre assistência, pesquisa e ensino. Minha trajetória
+            combina formação médica com produção científica contínua, buscando
+            transformar perguntas clínicas em estudos bem desenhados, e resultados
+            em orientação para colegas e pacientes.
+          </p>
+
+          <p>
+            Acredito que o exercício da medicina começa muito antes do consultório:
+            na leitura crítica de um artigo, na orientação de um aluno, na troca
+            honesta entre pares. É esse o tipo de prática que procuro construir
+            todos os dias.
+          </p>
+
+          <a href="#lattes" class="link-arrow">
+            Ver currículo Lattes completo
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <figure class="about__photo-feature">
+          <img src="assets/img/foto-1.png" alt="Luiz Ricardo em momento de trabalho" loading="lazy" width="800" height="1000" />
+        </figure>
+
+        <aside class="about__cards">
+          <article class="info-card">
+            <div class="info-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3 class="info-card__title">Áreas de interesse</h3>
+            <p class="info-card__text">
+              Clínica médica, cardiologia, saúde pública, medicina baseada
+              em evidências e tudo que conecta o paciente à ciência de forma
+              humana.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 class="info-card__title">Formação</h3>
+            <p class="info-card__text">
+              Graduação em Medicina pela UFPI (Campus Picos) ·
+              pesquisador em iniciação científica com produção bibliográfica
+              contínua e cursos de extensão pela Fiocruz.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="info-card__title">Estágios &amp; Vivências</h3>
+            <p class="info-card__text">
+              VER-SUS no SUS, monitoria no POPMORF, Vice-Presidência no
+              NUPEC (IFMSA Brazil) e organização de simpósios, cursos
+              e eventos acadêmicos.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3 class="info-card__title">Ensino &amp; Cuidado</h3>
+            <p class="info-card__text">
+              Orientação de estudos, leitura crítica de artigos, divulgação
+              científica acessível e cuidado com a comunidade —
+              especialmente no Semiárido Nordestino.
+            </p>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====== DESCONTOS ESTRATÉGIA MED ====== -->
+    <section class="cupom" id="descontos">
+      <div class="container">
+        <header class="cupom__header">
+          <span class="eyebrow">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">Parceria exclusiva</span>
+          </span>
+          <h2 class="section__title">
+            Estude com a <em>melhor plataforma</em><br />
+            para medicina, com o meu cupom.
+          </h2>
+          <p class="cupom__lead">
+            Como pesquisador e estudante, sei o quanto uma boa preparação
+            faz diferença. Por isso sou parceiro do Estratégia MED — e
+            trouxe um desconto especial para você usar nos cursos,
+            extensivos e pacotes da plataforma.
+          </p>
+        </header>
+
+        <div class="cupom__grid">
+          <!-- Coluna da foto (sua) -->
+          <figure class="cupom__media">
+            <div class="cupom__photo-frame">
+              <img
+                src="assets/img/foto-2.png"
+                alt="Luiz Ricardo — parceiro Estratégia MED"
+                class="cupom__photo"
+                loading="lazy"
+                width="800"
+                height="1000"
+              />
+              <span class="cupom__ribbon" aria-label="Melhor oferta">
+                <span>Melhor</span>
+                <span>Oferta</span>
+              </span>
+              <div class="cupom__photo-overlay" aria-hidden="true"></div>
+            </div>
+            <figcaption class="cupom__caption">
+              <span class="cupom__avatar-mark">L<span>·</span>R</span>
+              <div>
+                <strong>Luiz Ricardo</strong>
+                <span>Pesquisador · Parceiro oficial</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Coluna do cupom -->
+          <div class="cupom__card-col">
+            <article class="cupom__card">
+              <div class="cupom__card-top">
+                <span class="cupom__pill">
+                  <span class="cupom__pill-dot"></span>
+                  CUPOM EXCLUSIVO
+                </span>
+                <span class="cupom__discount">
+                  <strong>10%</strong>
+                  <em>ou mais</em>
+                </span>
+              </div>
+
+              <h3 class="cupom__card-title">
+                Garanta seu desconto no<br />
+                <span>Estratégia MED</span>
+              </h3>
+
+              <!-- Cartão do código (estilo cupom físico) -->
+              <div class="cupom__code" role="group" aria-label="Código do cupom">
+                <div class="cupom__code-side cupom__code-side--left" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+                <div class="cupom__code-body">
+                  <span class="cupom__code-label">Use o código</span>
+                  <span class="cupom__code-value" id="cupomCode">RICARDOMED</span>
+                </div>
+                <button type="button" class="cupom__copy" data-copy-target="cupomCode" aria-label="Copiar cupom">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copiar</span>
+                </button>
+              </div>
+
+              <!--
+                ============================================================
+                LINK DO CHECKOUT ESTRATÉGIA MED (com UTM):
+                Substitua o href abaixo pelo link oficial de cadastro/compra
+                com o cupom já aplicado (UTM recomendado).
+                ============================================================
+              -->
+              <a
+                href="https://med.estrategia.com/cursos/carrinho/?utm_source=site-luizricardo&utm_medium=parceria&utm_campaign=cupom-ricardomed"
+                class="btn btn--primary btn--xl"
+                target="_blank" rel="noopener noreferrer"
+              >
+                QUERO MEU DESCONTO
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+
+              <ul class="cupom__trust" role="list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Garantia de 30 dias
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Aplicado em qualquer curso
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Válido por tempo limitado
+                </li>
+              </ul>
+            </article>
+
+            <p class="cupom__disclaimer">
+              * Desconto aplicado automaticamente ao usar o cupom
+              <strong>RICARDOMED</strong> no checkout. Promoção sujeita a
+              alteração pela plataforma.
+            </p>
+          </div>
+        </div>
+
+        <!-- Por que recomendo -->
+        <div class="cupom__why">
+          <span class="eyebrow">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">Por que recomendo</span>
+          </span>
+          <div class="cupom__why-grid">
+            <article class="why-card">
+              <div class="why-card__num">01</div>
+              <h3>Didática que respeita o seu tempo</h3>
+              <p>
+                Professores que explicam com profundidade clínica,
+                sem enrolação — perfeito para quem estuda em meio a
+                plantões, IC e aulas.
+              </p>
+            </article>
+            <article class="why-card">
+              <div class="why-card__num">02</div>
+              <h3>Banco de questões gigante</h3>
+              <p>
+                Milhares de questões comentadas, filtros por tema e
+                simulados cronometrados para você treinar exatamente
+                o que cai na sua prova.
+              </p>
+            </article>
+            <article class="why-card">
+              <div class="why-card__num">03</div>
+              <h3>Material sempre atualizado</h3>
+              <p>
+                Revisado periodicamente para alinhar com as bancas
+                e diretrizes mais recentes — o tipo de recurso que
+                todo estudante de medicina precisa.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== ATUALIZAÇÕES LATTES ====== -->
+    <section class="lattes" id="lattes">
+      <div class="container">
+        <header class="section-head section-head--light">
+          <span class="eyebrow eyebrow--light">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">Curriculo Lattes · ao vivo</span>
+          </span>
+          <h2 class="section__title section__title--light">
+            Da bancada à <em>publicação</em> —<br />
+            minha produção em um só lugar.
+          </h2>
+          <p class="section-head__lead">
+            Esta seção é atualizada automaticamente a partir do meu
+            currículo Lattes. Última coleta: <time id="lattesUpdated">—</time>.
+          </p>
+        </header>
+
+        <!-- Filtros -->
+        <div class="lattes__filters" role="tablist" aria-label="Filtros de tipo">
+          <button class="chip is-active" data-filter="all"      role="tab" aria-selected="true">Tudo</button>
+          <button class="chip"           data-filter="publicacao" role="tab" aria-selected="false">Publicações</button>
+          <button class="chip"           data-filter="evento"     role="tab" aria-selected="false">Eventos</button>
+          <button class="chip"           data-filter="projeto"    role="tab" aria-selected="false">Projetos</button>
+          <button class="chip"           data-filter="orientacao" role="tab" aria-selected="false">Orientações</button>
+        </div>
+
+        <!-- Timeline -->
+        <ol class="timeline" id="lattesTimeline" role="list" aria-live="polite">
+          <li class="timeline__loading">Carregando atualizações do Lattes…</li>
+        </ol>
+
+        <p class="lattes__empty" id="lattesEmpty" hidden>
+          Nenhum item encontrado neste filtro.
+        </p>
+
+        <a
+          href="http://lattes.cnpq.br/0389309199791688"
+          target="_blank" rel="noopener noreferrer"
+          class="btn btn--ghost lattes__cta"
+        >
+          Ver currículo completo no Lattes
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ====== WHAT'S NEW? — Novidades da semana ====== -->
+    <section class="whatsnew" id="feed">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">What’s new? · atualizado hoje</span>
+          </span>
+          <h2 class="section__title">
+            O que saiu de <em>novo</em> esta semana
+          </h2>
+          <p class="section-head__lead">
+            Toda manhã, um resumo editorial do que mudou em PubMed e
+            OpenEvidence nas áreas que acompanho — para você começar
+            o dia com o radar ligado. Última coleta: <time id="feedUpdated">—</time>.
+          </p>
+        </header>
+
+        <!-- Filtro de tema (PubMed ao vivo) -->
+        <div class="wn-tools" role="group" aria-label="Filtro por tema">
+          <label for="wnTopic" class="wn-tools__label">Tema</label>
+          <input
+            type="text"
+            id="wnTopic"
+            class="wn-tools__input"
+            list="wnTopicList"
+            placeholder="Todas as áreas — busque qualquer tema (ex.: cirurgia, pediatria, global health)"
+            autocomplete="off"
+          />
+          <datalist id="wnTopicList">
+            <option value="Todas as áreas"></option>
+            <option value="cardiology"></option>
+            <option value="surgery"></option>
+            <option value="pediatrics"></option>
+            <option value="internal medicine"></option>
+            <option value="public health"></option>
+            <option value="medical education"></option>
+            <option value="global health"></option>
+            <option value="epidemiology"></option>
+            <option value="evidence-based medicine"></option>
+            <option value="primary care"></option>
+            <option value="emergency medicine"></option>
+            <option value="infectious diseases"></option>
+            <option value="oncology"></option>
+            <option value="neurology"></option>
+          </datalist>
+          <button type="button" id="wnTopicAll" class="wn-tools__btn">Limpar</button>
+          <span class="wn-tools__source">Fonte: PubMed (NCBI) · últimos 60 dias</span>
+        </div>
+
+        <!-- Destaque do dia -->
+        <article class="wn-hero" id="wnHero" hidden>
+          <div class="wn-hero__head">
+            <span class="wn-hero__badge">
+              <span class="wn-hero__dot"></span>
+              DESTAQUE DE HOJE
+            </span>
+            <time class="wn-hero__date" id="wnHeroDate"></time>
+          </div>
+
+          <div class="wn-hero__grid">
+            <div class="wn-hero__body">
+              <span class="wn-hero__term" id="wnHeroTerm"></span>
+              <h3 class="wn-hero__title" id="wnHeroTitle"></h3>
+              <p class="wn-hero__meta"  id="wnHeroMeta"></p>
+              <p class="wn-hero__resumo" id="wnHeroResumo"></p>
+              <div class="wn-hero__tags" id="wnHeroTags"></div>
+              <a class="wn-hero__cta" id="wnHeroCta" href="#" target="_blank" rel="noopener noreferrer">
+                Ler na fonte
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+
+            <aside class="wn-hero__aside">
+              <h4>O que isso muda na prática</h4>
+              <p id="wnHeroImplica"></p>
+            </aside>
+          </div>
+        </article>
+
+        <!-- Resumo da semana (até 3 cards) -->
+        <div class="wn-section">
+          <div class="wn-section__head">
+            <h3 class="wn-section__title">Resumo da semana</h3>
+            <span class="wn-section__count" id="wnWeekCount"></span>
+          </div>
+          <div class="wn-grid" id="wnWeek"></div>
+        </div>
+
+        <!-- Linha do tempo (apenas últimos 7 dias, com "Ver mais") -->
+        <div class="wn-section">
+          <div class="wn-section__head">
+            <h3 class="wn-section__title">Linha do tempo <span class="wn-section__sub">— últimos 7 dias</span></h3>
+          </div>
+          <ol class="wn-timeline" id="wnTimeline" role="list" aria-live="polite">
+            <li class="wn-loading">Carregando novidades…</li>
+          </ol>
+          <p class="wn-empty" id="wnEmpty" hidden>Nenhuma novidade nos últimos 7 dias.</p>
+
+          <div class="wn-more" id="wnMoreWrap" hidden>
+            <button class="wn-more__btn" id="wnMoreBtn" type="button">
+              Ver mais (anteriores a 7 dias)
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Estudos recentes do PubMed (filtro por tema, busca ao vivo) -->
+        <div class="wn-section wn-section--pubmed">
+          <div class="wn-section__head">
+            <h3 class="wn-section__title">
+              Estudos recentes
+              <span class="wn-section__sub">— PubMed · últimos 60 dias</span>
+            </h3>
+          </div>
+          <ol class="wn-pubmed" id="wnPubmed" role="list" aria-live="polite">
+            <li class="wn-loading">Carregando publicações recentes…</li>
+          </ol>
+          <p class="wn-empty" id="wnPubmedEmpty" hidden>
+            Nenhum artigo recente encontrado para este tema. Tente outro filtro.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CONTATO + RODAPÉ ====== -->
+    <section class="contact" id="contato">
+      <div class="container contact__inner">
+        <header class="section-head section-head--center">
+          <span class="eyebrow eyebrow--light">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">Vamos conversar</span>
+          </span>
+          <h2 class="section__title section__title--light">
+            Me siga no<br />
+            <em>Instagram</em>
+          </h2>
+          <p class="section-head__lead section-head__lead--light">
+            Por lá eu compartilho divulgação científica acessível,
+            bastidores da pesquisa e atualizações da minha rotina
+            como estudante de medicina.
+          </p>
+        </header>
+
+        <div class="contact__grid">
+          <a href="https://www.instagram.com/luizricardo.sf" target="_blank" rel="noopener noreferrer" class="contact-card contact-card--featured">
+            <div class="contact-card__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <span class="contact-card__label">Instagram</span>
+            <span class="contact-card__value">@luizricardo.sf</span>
+            <span class="contact-card__hint">Divulgação científica, rotina e bastidores →</span>
+          </a>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="container footer__inner">
+          <div class="footer__brand">
+            <span class="footer__mark">L<span>·</span>R</span>
+            <div>
+              <strong>Luiz Ricardo de Sousa Fernandes</strong>
+              <span>Estudante de medicina · Pesquisador</span>
+            </div>
+          </div>
+
+          <p class="footer__legal">
+            As atualizações do Lattes são obtidas do
+            <a href="http://lattes.cnpq.br/0389309199791688" target="_blank" rel="noopener noreferrer">currículo público</a>
+            e reproduzidas conforme termos da plataforma CNPq.
+            O feed científico agrega resumos do
+            <a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" rel="noopener noreferrer">PubMed/NCBI</a>
+            e da <a href="https://www.openevidence.org" target="_blank" rel="noopener noreferrer">OpenEvidence</a>;
+            os textos completos pertencem às fontes originais.
+            Este site tem caráter informativo e não substitui
+            orientação médica profissional.
+          </p>
+
+          <p class="footer__copy">
+            © <span id="year">2026</span> · Construído com pesquisa, café e curiosidade.
+          </p>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+# ============================================================
+#  feed_cache.json — Fusão de PubMed + OpenEvidence
+# ============================================================
+#  Este arquivo é gerado pelo agregador que roda após os jobs
+#  fetch_pubmed.py e fetch_openevidence.py. O frontend consome
+#  este arquivo único, em vez de chamar as APIs em tempo real.
+# ============================================================
+{
+  "ultima_coleta": "2026-07-13T08:00:00",
+  "total": 4,
+  "destaque": {
+    "titulo":   "Early statin therapy in acute coronary syndromes: a systematic review and meta-analysis",
+    "autores":  ["Chen L", "Mendes P", "Yamada R", "Okafor S", "Patel V"],
+    "revista":  "JAMA Cardiology",
+    "ano":      "2026",
+    "resumo":   "Meta-análise de 24 ensaios clínicos randomizados (n=18.450) mostra que início de estatinas em até 24h do evento reduz mortalidade cardiovascular em 18% (RR 0,82; IC95% 0,74–0,91) e reinfarto em 14%. Resultado reforça a recomendação de início precoce já nas primeiras horas pós-evento, com impacto direto na conduta em pronto-socorro.",
+    "url":      "https://pubmed.ncbi.nlm.nih.gov/39000001/",
+    "fonte":    "PubMed",
+    "termo":    "Cardiology",
+    "data":     "2026-07-12",
+    "tags":     ["diretriz", "metanálise", "alto-impacto"]
+  },
+    {
+      "titulo":   "Early statin therapy in acute coronary syndromes: a systematic review and meta-analysis",
+      "autores":  ["Chen L", "Mendes P", "Yamada R", "Okafor S", "Patel V"],
+      "revista":  "JAMA Cardiology",
+      "ano":      "2026",
+      "resumo":   "Meta-análise de 24 ensaios clínicos randomizados (n=18.450) mostra que início de estatinas em até 24h do evento reduz mortalidade cardiovascular em 18% (RR 0,82; IC95% 0,74–0,91) e reinfarto em 14%.",
+      "url":      "https://pubmed.ncbi.nlm.nih.gov/39000001/",
+      "fonte":    "PubMed",
+      "termo":    "Cardiology",
+      "data":     "2026-07-12"
+    },
+    {
+      "titulo":   "Atualização da diretriz ESC 2026: insuficiência cardíaca com fração de ejeção preservada",
+      "resumo":   "Consenso europeu recomenda quadrupla terapia (iSGLT2 + ARNI + betabloqueador + MRA) mesmo em ICFEp, com base nos ensaios EMPEROR-Preserved e DELIVER.",
+      "url":      "https://www.openevidence.org/insights/esc-2026-icfep",
+      "fonte":    "OpenEvidence",
+      "termo":    "Internal Medicine",
+      "data":     "2026-07-11"
+    },
+    {
+      "titulo":   "SGLT2 inhibitors and renal protection in non-diabetic CKD: meta-analysis of 12 trials",
+      "autores":  ["Almeida T", "Ferreira J", "Bastos M"],
+      "revista":  "NEJM",
+      "ano":      "2026",
+      "resumo":   "Inibidores de SGLT2 reduzem progressão de DRC em pacientes não diabéticos em 23% (HR 0,77; IC95% 0,69–0,86), com efeito consistente em subgrupos por etiologia e taxa de filtração basal.",
+      "url":      "https://pubmed.ncbi.nlm.nih.gov/39000002/",
+      "fonte":    "PubMed",
+      "termo":    "Systematic Review",
+      "data":     "2026-07-10"
+    },
+    {
+      "titulo":   "Simpósio: Medicina Baseada em Evidências no ensino de graduação médica",
+      "resumo":   "Revisão narrativa sobre integração de MBE no currículo médico: barriers identificados, modelos bem-sucedidos (McMaster, King's College) e indicadores de competência clínica mensuráveis.",
+      "url":      "https://www.openevidence.org/insights/mbe-graduacao",
+      "fonte":    "OpenEvidence",
+      "termo":    "Evidence-Based Medicine",
+      "data":     "2026-07-09"
+    }
+  ]
+}

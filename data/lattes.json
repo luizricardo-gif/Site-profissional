@@ -1,0 +1,59 @@
+{
+  "ultima_coleta": "2026-07-13T08:00:00",
+  "fonte": "http://lattes.cnpq.br/0389309199791688",
+  "total": 6,
+  "publicacoes": [
+    {
+      "tipo": "publicacao", "subtipo": "Artigo",
+      "titulo": "Marcadores inflamatórios na sepse neonatal tardia: coorte prospectiva em UTI de referência",
+      "ano": 2025, "autores": ["Luiz R. S. Fernandes", "Silva M", "Costa P"],
+      "veiculo": "Jornal de Pediatria", "doi": "10.1016/j.jped.2025.04.001",
+      "url": "http://lattes.cnpq.br/0389309199791688"
+    },
+    {
+      "tipo": "publicacao", "subtipo": "Artigo",
+      "titulo": "Adesão à terapia antirretroviral em adolescentes: revisão sistemática de barreiras estruturais",
+      "ano": 2024, "autores": ["Fernandes LRS", "Almeida T", "Bastos M"],
+      "veiculo": "Cadernos de Saúde Pública", "doi": "",
+      "url": "http://lattes.cnpq.br/0389309199791688"
+    },
+    {
+      "tipo": "publicacao", "subtipo": "Capítulo",
+      "titulo": "Medicina baseada em evidências: do ensaio clínico à beira do leito",
+      "ano": 2024, "autores": ["Fernandes LRS"],
+      "veiculo": "Editora Atheneu — Coleção Medicina Essencial",
+      "doi": "", "url": "http://lattes.cnpq.br/0389309199791688"
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "evento", "subtipo": "Apresentação oral",
+      "titulo": "Marcadores inflamatórios como preditores prognósticos em sepse neonatal: coorte prospectiva",
+      "ano": 2025, "local": "São Paulo, SP",
+      "url": "http://lattes.cnpq.br/0389309199791688"
+    },
+    {
+      "tipo": "evento", "subtipo": "Participação",
+      "titulo": "55º Congresso Brasileiro de Educação Médica (COBEM)",
+      "ano": 2024, "local": "Florianópolis, SC",
+      "url": "http://lattes.cnpq.br/0389309199791688"
+    }
+  ],
+  "projetos": [
+    {
+      "tipo": "projeto", "subtipo": "Projeto de pesquisa",
+      "titulo": "Desfechos clínicos de pacientes com DRC em uso de iSGLT2: estudo de coorte multicêntrico",
+      "ano": 2025, "descricao": "Coorte prospectiva em três centros universitários avaliando impacto dos inibidores de SGLT2 em desfechos renais e cardiovasculares em pacientes com DRC estágio 3-4.",
+      "situacao": "Em andamento", "url": "http://lattes.cnpq.br/0389309199791688"
+    }
+  ],
+  "orientacoes": [
+    {
+      "tipo": "orientacao", "subtipo": "Orientação em andamento",
+      "titulo": "Iniciação científica em medicina baseada em evidências — leitura crítica de revisões sistemáticas",
+      "ano": 2025, "orientando": "Mariana S. Oliveira",
+      "url": "http://lattes.cnpq.br/0389309199791688"
+    }
+  ],
+  "timeline": []
+}

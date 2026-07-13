@@ -1,0 +1,42 @@
+/* ============================================================
+   DESIGN TOKENS — PALETA EDITORIAL
+   Verde escuro (floresta/petróleo) + bege off-white + dourado.
+   Substituir livremente se quiser ajustar a identidade.
+   ============================================================ */
+:root {
+  /* --- Verdes (dominante) --- */
+  --color-green-900: #0d1f1c;   /* fundo principal escuro */
+  --color-green-800: #112925;   /* variação um tom acima */
+  --color-green-700: #1a3a33;   /* superfícies elevadas */
+  --color-green-600: #234d44;
+  --color-green-500: #2f6259;
+  --color-green-300: #6b948b;
+  --color-green-100: #d6e2df;
+
+  /* --- Bege / off-white (contraste) --- */
+  --color-cream-50:  #f7f1e6;   /* fundo claro principal */
+  --color-cream-100: #efe7d4;
+  --color-cream-200: #e3d6b8;
+
+  /* --- Dourado / champanhe (acento) --- */
+  --color-gold-500: #c9a96a;
+  --color-gold-400: #d4b87f;
+  --color-gold-300: #e2cb9b;
+
+  /* --- Texto --- */
+  --color-text-dark: #0d1f1c;
+  --color-text-light: #efe7d4;
+  --color-text-muted-dark: #4a5a57;
+  --color-text-muted-light: #b8c2bf;
+
+  /* --- Tipografia --- */
+  --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* --- Sombras / Bordas --- */
+  --shadow-sm: 0 1px 2px rgba(13, 31, 28, 0.06);
+  --shadow-md: 0 12px 32px rgba(13, 31, 28, 0.12);
+  --shadow-lg: 0 24px 60px rgba(13, 31, 28, 0.22);
+  --border-thin: 1px solid rgba(13, 31, 28, 0.08);
+  --border-light: 1px solid rgba(239, 231, 212, 0.14);
+}
